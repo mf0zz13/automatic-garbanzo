@@ -1,16 +1,19 @@
-<h1 align="Center">Assignment 5.1 Projects</h1>
+# Assignment 5.1 Projects
 
-<ol>
-<li>Check if integer is a palindrome</li>
-<li>Second item</li>
-<li>Third item</li>
-</0l>
+1. [Check if an integer is a palindrome](Part_1/)
+2. [Add the digits of a number](Part_2/)
+3. [Check an array for duplicates](Part_3/)
 
-<h2 align="Center">Check if integer is a palindrome</h2>
-<p1>This console application takes an number as an input. It then checks if it is a palindrome and presents the result to the user.</p1>
-<br></br>
-<p align="center">
-<img src=https://github.com/mf0zz13/automatic-garbanzo/blob/50c4e9a1c7fab33f3c4a317d6ec88f1247e599c0/Assignments/Week_5/5_1/Examples/FiveOne_1.gif alt="animated"/>
-</p>
-<br></br>
-<br></br>
+## Check if an integer is a palindrome
+
+This console application takes a number as input, checks whether it is a palindrome, and shows the result.
+
+![Palindrome checker running in a console](Examples/FiveOne_1.gif)
+
+## Add the digits of a number
+
+This console application takes a number and shows the sum of its digits. For example, `1234` gives `10`.
+
+## Check an array for duplicates
+
+This console application takes numbers separated by commas and reports whether any value appears more than once.
